@@ -238,10 +238,6 @@ VITE_API_URL=http://localhost:5000/api
 - Multiple payment methods support
 - Sales reporting
 
-## 📱 Screenshots
-
-*(Add screenshots of your application here)*
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -259,7 +255,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👨‍💻 Developer
 
 **Abel Adhanom**
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/AbelAdhanom)
 
 ## 🙏 Acknowledgments
 
@@ -269,7 +265,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-For support, email admin@abelcarcorner.com or open an issue in this repository.
+For support, email abeladhanom62@gmail.com or open an issue in this repository.
 
 ---
 
