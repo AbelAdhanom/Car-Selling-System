@@ -1,0 +1,142 @@
+.contact-page {
+  padding: 2rem 0 4rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+}
+
+.contact-info {
+  background-color: var(--secondary);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  height: fit-content;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-tagline {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-item {
+  display: flex;
+  gap: 1rem;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary) 0%, #1a3a5c 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.contact-item h4 {
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.contact-item p {
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.contact-item a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.contact-item a:hover {
+  color: var(--accent);
+}
+
+.contact-owner {
+  padding-top: 2rem;
+  border-top: 2px solid var(--border);
+}
+
+.contact-owner h4 {
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.contact-owner p {
+  color: var(--text-main);
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.contact-form-container {
+  background-color: var(--secondary);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.contact-form-container h2 {
+  margin-bottom: 1.5rem;
+}
+
+.inquiry-car-info {
+  background-color: var(--background);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  margin-bottom: 1.5rem;
+}
+
+.inquiry-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.inquiry-car {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0;
+}
+
+.required {
+  color: var(--error);
+}
+
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-info,
+  .contact-form-container {
+    padding: 1.5rem;
+  }
+
+  .contact-info h2 {
+    font-size: 1.75rem;
+  }
+}

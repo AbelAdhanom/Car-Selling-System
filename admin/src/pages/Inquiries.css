@@ -1,0 +1,50 @@
+.inquiries-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.inquiry-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detail-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.detail-row.full-width {
+  grid-template-columns: 1fr;
+}
+
+.detail-row strong {
+  color: var(--primary);
+}
+
+.detail-row a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.detail-row a:hover {
+  text-decoration: underline;
+}
+
+.inquiry-message {
+  background-color: var(--background);
+  padding: 1rem;
+  border-radius: var(--radius);
+  white-space: pre-line;
+  line-height: 1.6;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .detail-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

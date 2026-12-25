@@ -1,0 +1,63 @@
+═══════════════════════════════════════════════════════════
+    ABEL CAR CORNER - LOGIN INFORMATION & ACCESS URLS
+═══════════════════════════════════════════════════════════
+
+🔐 ADMIN LOGIN (Port 5176)
+─────────────────────────────────────────────────────────
+URL:      http://localhost:5176/login
+Email:    admin@abelcarcorner.com
+Password: admin123
+
+📌 After Login, You Can Access:
+  • Dashboard (statistics)
+  • Cars Management (add/edit/delete)
+  • Customer Inquiries
+  • Booking Requests
+  • Sales & Deals
+
+═══════════════════════════════════════════════════════════
+
+🌐 CUSTOMER FRONTEND (Port 5175)
+─────────────────────────────────────────────────────────
+Home Page:          http://localhost:5175/
+Browse Cars:        http://localhost:5175/cars
+About:              http://localhost:5175/about
+Track Booking:      http://localhost:5175/booking-status
+Contact:            http://localhost:5175/contact
+
+📌 Customers Don't Need Login - They Can:
+  • Browse available cars
+  • Book test drives
+  • Track their bookings
+  • Contact you
+
+═══════════════════════════════════════════════════════════
+
+🔧 BACKEND API (Port 5000)
+─────────────────────────────────────────────────────────
+API URL: http://localhost:5000
+Status:  ✅ Running
+
+═══════════════════════════════════════════════════════════
+
+⚠️ IMPORTANT NOTES:
+─────────────────────────────────────────────────────────
+1. Admin Panel = Port 5176 (requires login)
+2. Customer Site = Port 5175 (no login needed)
+3. DON'T try to access /login on port 5175 (404 error)
+4. Backend must be running for both sites to work
+
+═══════════════════════════════════════════════════════════
+
+🧪 QUICK TEST:
+─────────────────────────────────────────────────────────
+1. Open: http://localhost:5176/login
+2. Login as admin
+3. Go to Dashboard - should show statistics
+4. Open new tab: http://localhost:5175
+5. Browse cars - should show your listings
+
+═══════════════════════════════════════════════════════════
+
+✅ ALL SYSTEMS READY!
+Admin, Frontend, and Backend are all running successfully.
