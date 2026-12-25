@@ -255,7 +255,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👨‍💻 Developer
 
 **Abel Adhanom**
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/AbelAdhanom)
+- GitHub: [@AbelAdhanom](https://github.com/AbelAdhanom)
 
 ## 🙏 Acknowledgments
 
