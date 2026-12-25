@@ -55,7 +55,7 @@ Before you begin, ensure you have the following installed:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/abel-car-corner.git
+git clone https://github.com/AbelAdhanom/abel-car-corner.git
 cd abel-car-corner
 ```
 
@@ -259,7 +259,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👨‍💻 Developer
 
 **Abel Adhanom**
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- GitHub: [@AbelAdhanom](https://github.com/AbelAdhanom)
+- Repository: [Car-Selling-System](https://github.com/AbelAdhanom/Car-Selling-System)
 
 ## 🙏 Acknowledgments
 
